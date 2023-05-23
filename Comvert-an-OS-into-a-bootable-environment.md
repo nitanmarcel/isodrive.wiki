@@ -4,7 +4,7 @@ Convert the disk image file to a raw file
 * `qemu-img convert /path/to/disk.qcow2 -O raw  /output/path/to/disk.raw`
 
 Use `dd` to create an working iso image for IsoDrive
-* `dd if=/path/to/disk.raw of=/path/to/disk.iso`
+* `dd if=/path/to/disk.raw of=/output/path/to/disk.iso`
 
 Push the iso image on your mobile device and boot it with isodrive I'm read write mode
 * `isodrive /path/to/disk.iso 0 0`
