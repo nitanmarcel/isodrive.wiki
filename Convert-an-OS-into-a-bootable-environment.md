@@ -6,5 +6,5 @@ Convert the disk image file to a raw file
 Use `dd` to create an working iso image for IsoDrive
 * `dd if=/path/to/disk.raw of=/output/path/to/disk.iso`
 
-Push the iso image on your mobile device and boot it with isodrive I'm read write mode
+Push the iso image on your mobile device and boot it with isodrive in read write mode
 * `isodrive /path/to/disk.iso -rw`
